@@ -124,6 +124,7 @@ Deploy it on anything from a cheap VPS to enterprise GPU clusters. Interact via 
 - 🔴 [hermes-plugin-chrome-profiles](https://github.com/anpicasso/hermes-plugin-chrome-profiles) — Profile switching via CDP.
 - 🔴 [hermes-cloudflare](https://github.com/raulvidis/hermes-cloudflare) — Cloudflare-based headless browsing.
 - 🟡 [evey-bridge-plugin](https://github.com/42-evey/evey-bridge-plugin) — Claude Code ↔ Hermes handoff.
+- 🟡 [memex-hermes](https://pypi.org/project/memex-hermes/) — Bridges Hermes into the [memex-mvp](https://www.npmjs.com/package/memex-mvp) unified-memory corpus. One search across Hermes + Claude Code + OpenClaw + Telegram. Single-client Hermes users likely don't need this — built-in memory covers that.
 
 ---
 
